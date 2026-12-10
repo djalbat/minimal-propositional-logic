@@ -1,16 +1,15 @@
 
 
-                              statement  ::=  "¬"<NO_WHITESPACE>metaArgument (10)
+                              statement  ::=  "¬"<NO_WHITESPACE>metaArgument - LOGIC_NEGATION
 
-                                           |  metaArgument ( "∧" (-9) 
+                                           |  metaArgument ( "∧"   - LOGIC_CONJUNCTION
 
-                                                           | "∨" (-8) 
+                                                           | "∨"   - LOGIC_DISJUNCTION
 
-                                                           | "⇒" (-7) 
+                                                           | "⇒"   - LOGIC_IMPLIES
 
-                                                           | "⇐" (-7) 
+                                                           | "⇐"   - LOGIC_IMPLIED_BY 
 
-                                                           | "𝗂𝖿𝖿" (-6) ) ` metaArgument
+                                                           | "𝗂𝖿𝖿" - LOGIC_IF_AND_ONLY_IF ) ` metaArgument
 
                                            ;
-
