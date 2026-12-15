@@ -1,6 +1,6 @@
 
 
-                              statement  ::=  "¬"<NO_WHITESPACE>metaArgument - LOGIC_NEGATION
+                              statement  ::=  "¬" metaArgument - LOGIC_NEGATION
 
                                            |  metaArgument ( "∧"   - LOGIC_CONJUNCTION
 
